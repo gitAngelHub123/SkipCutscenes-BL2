@@ -1,0 +1,10 @@
+[project]
+name = "SaltarCinematicas"
+version = "1.0.0"
+description = "Skip Borderlands 2 cutscenes with one key, or automatically."
+authors = [{ name = "Angel" }]
+license = "MIT"
+
+[tool.sdkmod]
+name = "Saltar cinemáticas"
+supported_games = ["BL2"]
